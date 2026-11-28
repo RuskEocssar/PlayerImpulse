@@ -39,12 +39,10 @@
     scoreboard players operation #pliH.z1 pliS. *= #pliH.z2 pliS.
     scoreboard players operation #pliH.x1 pliS. += #pliH.y1 pliS.
     scoreboard players operation #pliH.x1 pliS. += #pliH.z1 pliS.
-    scoreboard players operation #pliH.x1 pliS. /= #c100000 _
+    scoreboard players add #pliH.x1 pliS. 5000
+    scoreboard players operation #pliH.x1 pliS. /= #c10000 _
     scoreboard players operation @s pliS.velocity = #pliH.x1 pliS.
     # モーションを反映
-    scoreboard players operation #pliH.1 pliS. = @s pliS.velocity
-    scoreboard players operation #pliH.2 pliS. = @s pliS.velocity
-    scoreboard players operation #pliH.1 pliS. %= #c255 _
-    scoreboard players operation #pliH.2 pliS. /= #c255 _
-    execute if score #pliH.1 pliS. matches 1.. store result storage pl_impulse:zz components."minecraft:enchantments"."zz.pl_impulse:impulse_001" int 1 run scoreboard players get #pliH.1 pliS.
-    execute if score #pliH.2 pliS. matches 1.. store result storage pl_impulse:zz components."minecraft:enchantments"."zz.pl_impulse:impulse_255" int 1 run scoreboard players get #pliH.2 pliS.
+    execute if score @s pliS.velocity matches 1..255 store result storage pl_impulse:zz _.components."minecraft:enchantments"."zz.pl_impulse:impulse_001" int 1 run scoreboard players get @s pliS.velocity
+    execute if score @s pliS.velocity matches 256..2550 store result storage pl_impulse:zz _.components."minecraft:enchantments"."zz.pl_impulse:impulse_01" int 0.1 run scoreboard players get @s pliS.velocity
+    execute if score @s pliS.velocity matches 2551..25500 store result storage pl_impulse:zz _.components."minecraft:enchantments"."zz.pl_impulse:impulse_1" int 0.01 run scoreboard players get @s pliS.velocity

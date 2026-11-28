@@ -20,8 +20,9 @@
         scoreboard objectives add pliS.velocity dummy "大きさ"
 
 ## Score Holder
+    scoreboard players set #c10 _ 10
     scoreboard players set #c255 _ 255
-    scoreboard players set #c100000 _ 100000
+    scoreboard players set #c10000 _ 10000
 
 ## Tags
     #> Public

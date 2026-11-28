@@ -1,14 +1,14 @@
-# PlayerImpulse
+# PlayerImpulse v26.3
 Player Motion Datapack with `apply_impulse` enchantment effect.  
 `apply_impulse`エンチャントエフェクトを使ったプレイヤーへのモーション付与ができるデータパックです。  
 カスタムエンチャントを用いているため、Minecraftの実験的機能を含んでいます。  
 
 *このデータパックはプレイヤーのサドルスロットを利用しているため、同様にサドルスロットを使用しているデータパックを併用する場合は、競合する可能性があります。
 
-対応バージョン：25w41a ~ 26.1
+対応バージョン：26.3
 
 ## 目次
-- [PlayerImpulse](#playerimpulse)
+- [PlayerImpulse v26.3](#playerimpulse-v263)
   - [目次](#目次)
 - [使い方](#使い方)
 - [使用例(フックショット)](#使用例フックショット)

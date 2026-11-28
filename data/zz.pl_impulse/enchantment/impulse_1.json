@@ -29,24 +29,22 @@
                     "coordinate_scale": [1, 1, 1],
                     "magnitude": {
                         "type": "linear",
-                        "base": 2.55,
-                        "per_level_above_first": 2.55
+                        "base": 1,
+                        "per_level_above_first": 1
                     }
                 },
-                "requirements": [
-                    {
-                        "condition": "value_check",
-                        "value": {
-                            "type": "storage",
-                            "storage":"pl_impulse:zz",
-                            "path": "_.mode"
-                        },
-                        "range": {
-                            "min": 0,
-                            "max": 0
-                        }
+                "requirements": {
+                    "type": "int_value_check",
+                    "value": {
+                        "type": "storage",
+                        "storage":"pl_impulse:zz",
+                        "path": "_.mode"
+                    },
+                    "test": {
+                        "min": 0,
+                        "max": 0
                     }
-                ]
+                }
             },
             {
                 "effect": {
@@ -55,24 +53,22 @@
                     "coordinate_scale": [1, 1, 1],
                     "magnitude": {
                         "type": "linear",
-                        "base": 2.55,
-                        "per_level_above_first": 2.55
+                        "base": 1,
+                        "per_level_above_first": 1
                     }
                 },
-                "requirements": [
-                    {
-                        "condition": "value_check",
-                        "value": {
-                            "type": "storage",
-                            "storage":"pl_impulse:zz",
-                            "path": "_.mode"
-                        },
-                        "range": {
-                            "min": 1,
-                            "max": 1
-                        }
+                "requirements": {
+                    "type": "int_value_check",
+                    "value": {
+                        "type": "storage",
+                        "storage":"pl_impulse:zz",
+                        "path": "_.mode"
+                    },
+                    "test": {
+                        "min": 1,
+                        "max": 1
                     }
-                ]
+                }
             },
             {
                 "effect": {
@@ -81,29 +77,27 @@
                     "coordinate_scale": [1, 1, 1],
                     "magnitude": {
                         "type": "linear",
-                        "base": 2.55,
-                        "per_level_above_first": 2.55
+                        "base": 1,
+                        "per_level_above_first": 1
                     }
                 },
-                "requirements": [
-                    {
-                        "condition": "value_check",
-                        "value": {
-                            "type": "storage",
-                            "storage":"pl_impulse:zz",
-                            "path": "_.mode"
-                        },
-                        "range": {
-                            "min": 2,
-                            "max": 2
-                        }
+                "requirements": {
+                    "type": "int_value_check",
+                    "value": {
+                        "type": "storage",
+                        "storage":"pl_impulse:zz",
+                        "path": "_.mode"
+                    },
+                    "test": {
+                        "min": 2,
+                        "max": 2
                     }
-                ]
+                }
             },
             {
                 "effect": {
                     "type": "run_function",
-                    "function": "zz.pl_impulse:impulse/tp_end_255"
+                    "function": "zz.pl_impulse:impulse/tp_end"
                 }
             }
         ],
