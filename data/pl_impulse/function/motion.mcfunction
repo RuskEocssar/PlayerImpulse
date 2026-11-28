@@ -22,6 +22,6 @@
     execute if data storage pl_impulse:zz in{inertia:true} run scoreboard players set @s pliS.setting 1
 
 ## モーションを付与
-    data modify storage pl_impulse:zz _.components."minecraft:equippable" set value {slot:"saddle",equip_sound:"intentionally_empty"}
+    data modify storage pl_impulse:zz _.components."minecraft:equippable" set value {slot:"saddle"}
     data modify entity 4fe002bb-0-6-0-a00000001 Item.components merge from storage pl_impulse:zz _.components
     item replace entity @s saddle from entity 4fe002bb-0-6-0-a00000001 container.0
