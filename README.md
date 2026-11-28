@@ -5,7 +5,7 @@ Player Motion Datapack with `apply_impulse` enchantment effect.
 
 *このデータパックはプレイヤーのサドルスロットを利用しているため、同様にサドルスロットを使用しているデータパックを併用する場合は、競合する可能性があります。
 
-対応バージョン：26.4
+対応バージョン：26.3～26.4
 
 ## 目次
 - [PlayerImpulse v26.4](#playerimpulse-v264)
