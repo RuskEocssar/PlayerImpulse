@@ -33,7 +33,7 @@ execute rotated <x rotation> <y rotation> run function pl_impulse:motion
 * <>内はデータ型 ()内は初期値
 
 pl_impulse: in {
-    velocity : <float>,     | (0.3f) 与えるモーションの強さ。 
+    velocity : <float>,     | (0.3f) 与えるモーションの強さ。0.01～255の範囲で設定できる。 
     add : <boolen>,         | (true) 同じtickですでにモーションが付与されているとき、それに加算するかどうか。trueの場合は、モーションの大きさを加算する。falseの場合は、モーションを上書きする。
     inertia : <boolen>,     | (true) すでにプレイヤーが受けている慣性を残すかどうか。falseの場合、慣性が低減される。
 }
